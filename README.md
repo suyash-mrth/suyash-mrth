@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc&height=200&section=header&text=Suyash&fontSize=70&fontColor=0b1220&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Suyash&fontSize=70&fontColor=102033&animation=twinkling" width="100%" alt="Suyash profile header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Building+with+HTML%2C+CSS+%26+JavaScript;Exploring+Python%2C+Java+%26+C%2B%2B;Learning+Web+and+Application+Development" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Exploring+Web+Development;Learning+C%2B%2B%2C+Python+and+Java;Building+with+Angular%2C+React+and+ASP.NET" alt="Typing animation" />
 </a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=suyash-mrth&color=7dd3fc&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/suyash-mrth?label=Followers&style=for-the-badge&color=7dd3fc)
+<img src="https://komarev.com/ghpvc/?username=suyash-mrth&color=7dd3fc&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/suyash-mrth?style=for-the-badge&color=7dd3fc&labelColor=303846&label=FOLLOWERS" alt="GitHub followers" />
 
 </div>
 
@@ -19,20 +19,9 @@
 const suyash = {
   title: "Computer Science Student",
   stack: [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "C++",
-    "C#",
-    "PHP",
-    "Python",
-    "Java",
-    "SQL",
-    "PostgreSQL",
-    "Angular",
-    "React.js",
-    "ASP.NET",
-    "Android Studio"
+    "HTML", "CSS", "JavaScript", "C++", "C#", "PHP",
+    "Python", "Java", "SQL", "PostgreSQL", "Angular",
+    "React.js", "ASP.NET", "Android Studio"
   ],
   launchedProjects: [],
   certifications: [],
@@ -45,7 +34,7 @@ const suyash = {
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,cs,php,py,java" alt="HTML, CSS, JavaScript, C++, C#, PHP, Python and Java" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,php,py,java,js" alt="C++, C#, PHP, Python, Java and JavaScript" />
 </p>
 
 ### Frontend
@@ -72,12 +61,12 @@ const suyash = {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=suyash-mrth&show_icons=true&theme=nord&hide_border=true&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" alt="Suyash's GitHub stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suyash-mrth&layout=compact&theme=nord&hide_border=true&border_color=7dd3fc&title_color=7dd3fc" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=suyash-mrth&show_icons=true&theme=nord&hide_border=true&title_color=7dd3fc&icon_color=7dd3fc&cache_seconds=86400" height="180" alt="Suyash's GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suyash-mrth&layout=compact&theme=nord&hide_border=true&title_color=7dd3fc&cache_seconds=86400" height="180" alt="Most used languages" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=suyash-mrth&theme=nord&hide_border=true&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub streak stats" />
+<img src="https://streak-stats.demolab.com?user=suyash-mrth&theme=nord&hide_border=true&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub contribution streak" />
 
 </div>
 
@@ -93,7 +82,7 @@ const suyash = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suyash-mrth&theme=nord&hide_border=true&color=7dd3fc&line=7dd3fc&point=7dd3fc" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=suyash-mrth&bg_color=2e3440&color=7dd3fc&line=7dd3fc&point=eceff4&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
@@ -102,13 +91,13 @@ const suyash = {
 <div align="center">
 
 <a href="https://www.linkedin.com/in/suyash-marathe-85b3b0368">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=0b1220" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=102033&labelColor=303846" alt="Connect on LinkedIn" />
 </a>
 
 </div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer" width="100%" alt="Sky blue waving footer" />
 
 </div>
