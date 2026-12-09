@@ -42,8 +42,6 @@
 
 <div align="center">
 
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com?user=suyash-mrth&theme=nord&hide_border=true&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub contribution streak" />
 
 </div>
