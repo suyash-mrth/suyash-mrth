@@ -51,15 +51,6 @@
 
 </div>
 
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suyash-mrth&bg_color=2e3440&color=7dd3fc&line=7dd3fc&point=eceff4&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-
-</div>
-
 ## 🤝 Connect With Me
 
 <div align="center">
