@@ -11,25 +11,6 @@
 <img src="https://komarev.com/ghpvc/?username=suyash-mrth&color=7dd3fc&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/suyash-mrth?style=for-the-badge&color=7dd3fc&labelColor=303846&label=FOLLOWERS" alt="GitHub followers" />
 
-</div>
-
-## 👨‍💻 Who I Am
-
-```ts
-const suyash = {
-  title: "Computer Science Student",
-  stack: [
-    "HTML", "CSS", "JavaScript", "C++", "C#", "PHP",
-    "Python", "Java", "SQL", "PostgreSQL", "Angular",
-    "React.js", "ASP.NET", "Android Studio"
-  ],
-  launchedProjects: [],
-  certifications: [],
-  status: "Learning and exploring software development",
-  openTo: []
-};
-```
-
 ## 🛠️ Tech Stack
 
 ### Languages
