@@ -42,9 +42,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=suyash-mrth&show_icons=true&theme=nord&hide_border=true&title_color=7dd3fc&icon_color=7dd3fc&cache_seconds=86400" height="180" alt="Suyash's GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suyash-mrth&layout=compact&theme=nord&hide_border=true&title_color=7dd3fc&cache_seconds=86400" height="180" alt="Most used languages" />
-
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=suyash-mrth&theme=nord&hide_border=true&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub contribution streak" />
